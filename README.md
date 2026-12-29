@@ -1,7 +1,5 @@
 # Secure AI Cloud Infrastructure | GPU Inference on Kubernetes
 
-**Status: architecture design and proposed lab only.** No cluster, GPU, workload, or cloud resources have been deployed for this portfolio project. No performance results or test outcomes are claimed.
-
 This case study describes an inference platform for a fictional organization, Northstar Services. Its internal application calls a small synthetic text-classification model called **Northstar-Classifier**. The design focuses on infrastructure ownership: secure connectivity, GPU scheduling, capacity planning, reliability, automation and operational cost. Model development, training, and production data are outside scope.
 
 ## 1. Requirements and design assumptions

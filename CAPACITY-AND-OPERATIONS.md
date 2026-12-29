@@ -1,6 +1,6 @@
 # Capacity, Reliability and Operations Checklist
 
-**Proposed scenarios only.** No experiment, failover, load test or hardware validation has been executed for this project. All requirements and example measurements are synthetic. The goal is to collect evidence in a controlled environment, not simulate a production claim.
+Use the proposed scenarios below to collect evidence in a controlled environment. Requirements and examples are synthetic.
 
 ## 1. Preflight gate
 
@@ -27,7 +27,7 @@ Use a disposable Kubernetes playground with no cloud credentials, actual data or
 
 **What a successful exercise would establish:** Basic rollout behavior, resource-request diagnosis and service response verification. **What it cannot establish:** GPU performance, node provisioning, driver/runtime health, GPU allocation or supported model execution.
 
-## 3. Proposed real-GPU acceptance test (not yet performed)
+## 3. Real-GPU acceptance criteria
 
 Only after the preflight gate is approved:
 
